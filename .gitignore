@@ -1,0 +1,8 @@
+# Ignore everything by default
+*
+
+# Whitelist Udaipur-2 folder
+!Udaipur-2/
+
+# Whitelist this .gitignore file so it's committed
+!.gitignore
